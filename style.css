@@ -1,0 +1,184 @@
+/* GENERAL */
+body{
+font-family: 'Poppins', sans-serif;
+background:#f8f5f2;
+}
+
+/* NAVBAR */
+.navbar{
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-brand{
+font-weight:bold;
+font-size:22px;
+letter-spacing:1px;
+}
+
+.nav-link{
+margin-left:15px;
+transition:0.3s;
+}
+
+.nav-link:hover{
+color:#ffc107 !important;
+}
+
+/* HERO CAROUSEL */
+.carousel-item img{
+height:600px;
+object-fit:cover;
+}
+
+.carousel-caption{
+background:rgba(0,0,0,0.5);
+padding:20px;
+border-radius:10px;
+}
+
+.carousel-caption h1{
+font-size:45px;
+font-weight:bold;
+}
+
+/* BUTTON */
+.btn-primary{
+background:#ff7a18;
+border:none;
+}
+
+.btn-primary:hover{
+background:#e96c0f;
+}
+
+/* MENU TITLE */
+h2{
+font-weight:bold;
+letter-spacing:2px;
+}
+
+/* CARD DESIGN */
+.card{
+border:none;
+border-radius:15px;
+transition:0.3s;
+}
+
+.card img{
+border-radius:15px 15px 0 0;
+height:220px;
+object-fit:cover;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* PRICE BADGE */
+.badge{
+font-size:15px;
+padding:8px 12px;
+margin-top:10px;
+}
+
+/* ABOUT FORM */
+form{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+form h3{
+font-weight:bold;
+margin-bottom:20px;
+}
+
+.form-control, .form-select{
+border-radius:8px;
+}
+
+.btn-dark{
+background:#222;
+}
+
+.btn-dark:hover{
+background:#444;
+}
+
+/* MOBILE */
+@media (max-width:768px){
+
+.carousel-item img{
+height:400px;
+}
+
+.carousel-caption h1{
+font-size:28px;
+}
+
+}
+.about-bg{
+background-image:url('products/donuts.png');
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.about-bg::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+z-index:0;
+}
+
+.about-bg .container{
+position:relative;
+z-index:1;
+}
+
+form{
+background:rgba(255,255,255,0.12);
+backdrop-filter:blur(10px);
+padding:35px;
+border-radius:15px;
+color:white;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+form h3{
+text-align:center;
+margin-bottom:25px;
+font-weight:bold;
+}
+
+.form-control,
+.form-select{
+background:rgba(255,255,255,0.85);
+border:none;
+border-radius:8px;
+}
+
+.form-control:focus,
+.form-select:focus{
+box-shadow:0 0 8px rgba(255,255,255,0.6);
+}
+
+.btn-dark{
+background:#ff7a18;
+border:none;
+font-weight:bold;
+}
+
+.btn-dark:hover{
+background:#e86c12;
+}
